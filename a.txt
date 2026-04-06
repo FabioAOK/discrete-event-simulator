@@ -1,5 +1,0 @@
-<<<<<<< HEAD
-etset
-=======
-teste
->>>>>>> teste
