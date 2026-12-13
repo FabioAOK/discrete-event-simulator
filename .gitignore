@@ -1,0 +1,24 @@
+# Build artifacts
+*.o
+!conjunto.o
+/theboys
+
+# Experimental graphical interface
+/theboys_sdl
+/theboys_sdl.c
+
+# Simulation output
+*.log
+output.txt
+saida.txt
+
+# Compressed archives
+*.zip
+*.tgz
+*.tar.gz
+
+# Editor files
+.vscode/
+.idea/
+*~
+*.swp
